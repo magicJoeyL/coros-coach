@@ -177,7 +177,7 @@ def _use_token_gateway(tok):
 # ---------------------------------------------------------------- 令牌
 def load_token():
     try:
-        with open(TOKEN_FILE) as f:
+        with open(TOKEN_FILE, encoding="utf-8") as f:
             return json.load(f)
     except Exception:
         return None
